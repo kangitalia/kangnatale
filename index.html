@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Il tuo regalo di Natale - Kang</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f0e7;
+  font-family: Georgia, serif;
+  color: #792b38;
+  text-align: center;
+  padding: 20px;
+}
+
+main {
+  width: 100%;
+  max-width: 440px;
+  padding: 30px 22px;
+}
+
+.logo {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  color: #9b2638;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 34px;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.gift-button {
+  border: none;
+  background: transparent;
+  font-size: 125px;
+  cursor: pointer;
+  margin: 20px 0;
+  transition: transform 0.3s ease;
+  animation: float 2s infinite ease-in-out;
+}
+
+.gift-button:hover {
+  transform: scale(1.12);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+.instruction {
+  font-size: 15px;
+  font-weight: bold;
+  color: #9b2638;
+}
+
+#surprise {
+  display: none;
+  animation: appear 0.8s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.amount {
+  font-size: 58px;
+  font-weight: bold;
+  color: #a52b3d;
+  margin: 25px 0;
+}
+
+.heart {
+  font-size: 30px;
+  margin-top: 25px;
+}
+
+.small {
+  font-size: 14px;
+  color: #805d58;
+}
+</style>
+</head>
+
+<body>
+
+<main>
+
+  <div class="logo">
+    KANG ITALIA · NATALE 2026
+  </div>
+
+  <section id="welcome">
+
+    <h1>Un regalo speciale per te!</h1>
+
+    <p>
+      Per ringraziarti di essere uno dei nostri
+      clienti più preziosi, abbiamo preparato
+      una sorpresa tutta per te.
+    </p>
+
+    <button
+      class="gift-button"
+      onclick="unwrap()"
+      aria-label="Apri il tuo regalo">
+      🎁
+    </button>
+
+    <p class="instruction">
+      CLICCA SUL PACCHETTO E SCOPRI LA SORPRESA!
+    </p>
+
+    <p class="small">
+      Un piccolo pensiero per rendere il tuo Natale ancora più speciale.
+    </p>
+
+  </section>
+
+  <section id="surprise">
+
+    <h1>🎉 Sorpresa!</h1>
+
+    <p>
+      Il tuo regalo di Natale è...
+    </p>
+
+    <div class="amount">50 €</div>
+
+    <p>
+      Un bonus speciale, pensato proprio per te!
+    </p>
+
+    <p>
+      Contatta il nostro team Kang per
+      attivare il tuo regalo.
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <p class="instruction">
+      BUON NATALE DA KANG!
+    </p>
+
+  </section>
+
+</main>
+
+<script>
+function unwrap() {
+  document.getElementById("welcome").style.display = "none";
+  document.getElementById("surprise").style.display = "block";
+}
+</script>
+
+</body>
+</html>
